@@ -97,5 +97,101 @@
     "poster": "video8.jpg",
     "category": "experiments",
     "credit": "Complete production by Himanshu Bais"
+  },
+  {
+    "title": "3D Experiment 01",
+    "type": "3D experiment",
+    "file": "3d-exp-01",
+    "poster": "3d-exp-01.jpg",
+    "category": "3d-experiments",
+    "credit": "Complete production by Himanshu Bais"
+  },
+  {
+    "title": "3D Experiment 02",
+    "type": "3D experiment",
+    "file": "3d-exp-02",
+    "poster": "3d-exp-02.jpg",
+    "category": "3d-experiments",
+    "credit": "Complete production by Himanshu Bais"
+  },
+  {
+    "title": "3D Experiment 03",
+    "type": "3D experiment",
+    "file": "3d-exp-03",
+    "poster": "3d-exp-03.jpg",
+    "category": "3d-experiments",
+    "credit": "Complete production by Himanshu Bais"
+  },
+  {
+    "title": "3D Experiment 04",
+    "type": "3D experiment",
+    "file": "3d-exp-04",
+    "poster": "3d-exp-04.jpg",
+    "category": "3d-experiments",
+    "credit": "Complete production by Himanshu Bais"
+  },
+  {
+    "title": "3D Experiment 05",
+    "type": "3D experiment",
+    "file": "3d-exp-05",
+    "poster": "3d-exp-05.jpg",
+    "category": "3d-experiments",
+    "credit": "Complete production by Himanshu Bais"
+  },
+  {
+    "title": "3D Experiment 06",
+    "type": "3D experiment",
+    "file": "3d-exp-06",
+    "poster": "3d-exp-06.jpg",
+    "category": "3d-experiments",
+    "credit": "Complete production by Himanshu Bais"
+  },
+  {
+    "title": "3D Experiment 07",
+    "type": "3D experiment",
+    "file": "3d-exp-07",
+    "poster": "3d-exp-07.jpg",
+    "category": "3d-experiments",
+    "credit": "Complete production by Himanshu Bais"
+  },
+  {
+    "title": "3D Experiment 08",
+    "type": "3D experiment",
+    "file": "3d-exp-08",
+    "poster": "3d-exp-08.jpg",
+    "category": "3d-experiments",
+    "credit": "Complete production by Himanshu Bais"
+  },
+  {
+    "title": "3D Experiment 09",
+    "type": "3D experiment",
+    "file": "3d-exp-09",
+    "poster": "3d-exp-09.jpg",
+    "category": "3d-experiments",
+    "credit": "Complete production by Himanshu Bais"
+  },
+  {
+    "title": "3D Experiment 10",
+    "type": "3D experiment",
+    "file": "3d-exp-10",
+    "poster": "3d-exp-10.jpg",
+    "category": "3d-experiments",
+    "credit": "Complete production by Himanshu Bais"
+  },
+  {
+    "title": "3D Experiment 11",
+    "type": "3D experiment",
+    "file": "3d-exp-11",
+    "poster": "3d-exp-11.jpg",
+    "category": "3d-experiments",
+    "credit": "Complete production by Himanshu Bais"
+  },
+  {
+    "title": "3D Experiment 12",
+    "type": "3D experiment",
+    "file": "3d-exp-12",
+    "poster": "3d-exp-12.jpg",
+    "category": "3d-experiments",
+    "credit": "Complete production by Himanshu Bais"
   }
 ]

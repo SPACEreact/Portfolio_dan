@@ -2,7 +2,7 @@
 'use strict';
 const EMAIL = 'himanshuworkofficial@gmail.com';
 const HANDLE = 'himanshu.bais';
-const FILTERS = [['all', 'For you'], ['films', 'Films'], ['ads', 'Ads'], ['posters', 'Posters'], ['experiments', 'Experiments']];
+const FILTERS = [['all', 'For you'], ['films', 'Films'], ['ads', 'Ads'], ['posters', 'Posters'], ['3d-experiments', '3D Experiments'], ['experiments', 'Experiments']];
 const ICONS = {
   heart: '<svg viewBox="0 0 24 24"><path d="M12 20.5S3.5 15.4 3.5 9.3A4.6 4.6 0 0 1 12 6.9a4.6 4.6 0 0 1 8.5 2.4c0 6.1-8.5 11.2-8.5 11.2Z"/></svg>',
   info: '<svg viewBox="0 0 24 24"><path d="M20.5 11.6a8.3 8.3 0 0 1-12.2 7.3L3.5 20.5l1.6-4.6a8.3 8.3 0 1 1 15.4-4.3Z"/></svg>',
@@ -34,7 +34,7 @@ document.querySelectorAll('[data-icon]').forEach(n => { n.innerHTML = ICONS[n.da
 /* ---------- data ---------- */
 const getJSON = url => fetch(url, { cache: 'no-cache' }).then(r => { if (!r.ok) throw Error(url); return r.json(); });
 Promise.all([getJSON('media.json'), getJSON('posters.json').catch(() => [])]).then(([v, p]) => {
-  videos = v.map(w => ({ kind: 'video', id: w.file, title: w.title, type: w.type, category: w.category, thumb: w.poster, src: 'media/' + w.file + '.mp4', caption: w.credit, link: 'https://drive.google.com/file/d/' + w.id + '/view' }));
+  videos = v.map(w => ({ kind: 'video', id: w.file, title: w.title, type: w.type, category: w.category, thumb: w.poster, src: 'media/' + w.file + '.mp4', caption: w.credit, link: w.id ? 'https://drive.google.com/file/d/' + w.id + '/view' : 'media/' + w.file + '.mp4', hasDrive: Boolean(w.id) }));
   posters = p.map(w => ({ kind: 'image', id: w.file, title: w.title, type: w.type || 'Poster', category: 'posters', thumb: w.src, src: w.src, caption: w.caption || '', link: w.src }));
   items = mix();
   $('stat-videos').textContent = videos.length;
@@ -260,7 +260,7 @@ function openSheet(item, from) {
   $('sheet-text').textContent = item.caption;
   $('sheet-actions').innerHTML =
     '<a class="btn btn-primary" href="mailto:' + EMAIL + '?subject=' + encodeURIComponent('Project enquiry — ' + item.title) + '">Work with me</a>' +
-    '<a class="btn" href="' + esc(item.link) + '" target="_blank" rel="noopener noreferrer">' + (item.kind === 'video' ? 'Watch original in Drive' : 'Open full-size image') + ' ↗</a>';
+    '<a class="btn" href="' + esc(item.link) + '" target="_blank" rel="noopener noreferrer">' + (item.kind === 'video' ? (item.hasDrive ? 'Watch original in Drive' : 'Open video') : 'Open full-size image') + ' ↗</a>';
   sheet.hidden = false; backdrop.hidden = false;
   requestAnimationFrame(() => { sheet.classList.add('open'); backdrop.classList.add('open'); });
   $('sheet-close').focus();
